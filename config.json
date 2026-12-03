@@ -1,8 +1,8 @@
 {
   "series": {
-    "name": "MY SERIES",
-    "hero": "Kai",
-    "hashtag": "#myseries"
+    "name": "NINETY DAYS",
+    "hero": "Dre",
+    "hashtag": "#ninetydaysdaddy"
   },
   "instagram": {
     "username": "IL_TUO_ACCOUNT",
@@ -20,7 +20,7 @@
   "auto_publish": true,
   "ai_label": true,
   "money": {
-    "per_follower": 10,
+    "per_follower": 12,
     "per_like": 1,
     "followers_at_start": 0
   },
@@ -70,6 +70,6 @@
     "suffix_one": "",
     "unit_name": "dollars",
     "coin": "$",
-    "meaning": "real money the hero can earn, spend, invest or lose; the audience bonus is support from fans"
+    "meaning": "real money Dre earns, spends or loses toward $30,000 for a custody lawyer and a two-bedroom apartment; the audience bonus is support from fans"
   }
 }
