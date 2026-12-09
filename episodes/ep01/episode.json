@@ -26,12 +26,12 @@
    "narration": "One letter could take my *daughter* away.",
    "camera": {
     "zoom": [
-     1.6,
-     1.75
+     1.35,
+     1.5
     ],
     "focus": [
      0.5,
-     0.6
+     0.27
     ]
    },
    "sfx": "hit",
@@ -117,8 +117,8 @@
      1.75
     ],
     "focus": [
-     0.5,
-     0.35
+     0.55,
+     0.22
     ]
    }
   },
@@ -141,12 +141,12 @@
    "narration": "Her mom's new husband wants *full custody*.",
    "camera": {
     "zoom": [
-     1.5,
-     1.65
+     1.4,
+     1.55
     ],
     "focus": [
      0.5,
-     0.4
+     0.42
     ]
    },
    "overlays": [
@@ -315,8 +315,8 @@
      1.45
     ],
     "focus": [
-     0.5,
-     0.62
+     0.55,
+     0.3
     ]
    },
    "sfx": "hit"
@@ -326,12 +326,12 @@
    "narration": "From her mom's *lawyer*. Sealed.",
    "camera": {
     "zoom": [
-     1.8,
-     1.95
+     1.7,
+     1.85
     ],
     "focus": [
-     0.5,
-     0.65
+     0.6,
+     0.33
     ]
    },
    "overlays": [
@@ -351,8 +351,8 @@
      2.2
     ],
     "focus": [
-     0.5,
-     0.66
+     0.6,
+     0.33
     ]
    },
    "overlays": [
@@ -372,8 +372,8 @@
      1.6
     ],
     "focus": [
-     0.5,
-     0.35
+     0.55,
+     0.22
     ]
    },
    "overlays": [
