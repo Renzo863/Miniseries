@@ -1,0 +1,459 @@
+{
+ "episode": 1,
+ "day_label": "DAY 90",
+ "series_name": "NINETY DAYS",
+ "hero": "Dre",
+ "tts": "kokoro",
+ "kokoro_voice": "am_fenrir",
+ "kokoro_speed": 1.08,
+ "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+ "voice_delay": 0.08,
+ "scene_pad": 0.22,
+ "voice": "en-US-AndrewNeural",
+ "voice_rate": "-5%",
+ "net_worth": 0,
+ "caption_mode": "words",
+ "stats": {
+  "home": "1 ROOM",
+  "job": "WAREHOUSE"
+ },
+ "music": "synth",
+ "music_level": 0.13,
+ "ad_safe": false,
+ "scenes": [
+  {
+   "image": "01.png",
+   "narration": "One letter could take my *daughter* away.",
+   "camera": {
+    "zoom": [
+     1.6,
+     1.75
+    ],
+    "focus": [
+     0.5,
+     0.6
+    ]
+   },
+   "sfx": "hit",
+   "overlays": [
+    {
+     "type": "hook",
+     "text": "90 DAYS TO KEEP MY DAUGHTER",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "image": "02.png",
+   "narration": "Rewind. I'm *Dre*. Thirty-eight. Single dad.",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.11
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "card",
+     "label": "CASH NOW",
+     "value": "$0",
+     "color": "red",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "03.png",
+   "narration": "Forty dollars. That's *everything* I have.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   "money": [
+    {
+     "amount": 40,
+     "label": "MY POCKET",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "image": "04.png",
+   "narration": "This is *Kiara*. She's nine.",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "KIARA · MY DAUGHTER",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "image": "04.png",
+   "narration": "She's my *whole* world.",
+   "camera": {
+    "zoom": [
+     1.6,
+     1.75
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "image": "01.png",
+   "narration": "Today, a man knocked. *Papers*.",
+   "camera": {
+    "zoom": [
+     1.03,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "image": "02.png",
+   "narration": "Her mom's new husband wants *full custody*.",
+   "camera": {
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "overlays": [
+    {
+     "type": "alert",
+     "text": "FULL CUSTODY",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "06.png",
+   "narration": "His name is *Grant*.",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "GRANT · THE NEW HUSBAND",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "06.png",
+   "narration": "The judge gave me *ninety days*.",
+   "camera": {
+    "zoom": [
+     1.4,
+     1.55
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "overlays": [
+    {
+     "type": "card",
+     "label": "HEARING IN",
+     "value": "90 DAYS",
+     "color": "red",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "image": "03.png",
+   "narration": "I need a *lawyer*. And a real home.",
+   "camera": {
+    "zoom": [
+     1.6,
+     1.75
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "card",
+     "label": "GOAL",
+     "value": "$30,000",
+     "color": "yellow",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "02.png",
+   "narration": "That's *thirty thousand* dollars.",
+   "camera": {
+    "zoom": [
+     1.12,
+     1.05
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "image": "06.png",
+   "narration": "I work nights at a *warehouse*.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "stats": {
+    "home": "1 ROOM",
+    "job": "WAREHOUSE"
+   }
+  },
+  {
+   "image": "05.png",
+   "narration": "Then my brother *Moe* texts me.",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "dm",
+     "from": "MOE",
+     "text": "Heard about the papers. I got $5K. Cash. Tonight.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "image": "05.png",
+   "narration": "Five grand. *Tonight*.",
+   "camera": {
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "image": "02.png",
+   "narration": "But Moe's money is *never* clean.",
+   "camera": {
+    "zoom": [
+     1.7,
+     1.85
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "image": "01.png",
+   "narration": "Then I see it. A second *envelope*.",
+   "camera": {
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.5,
+     0.62
+    ]
+   },
+   "sfx": "hit"
+  },
+  {
+   "image": "01.png",
+   "narration": "From her mom's *lawyer*. Sealed.",
+   "camera": {
+    "zoom": [
+     1.8,
+     1.95
+    ],
+    "focus": [
+     0.5,
+     0.65
+    ]
+   },
+   "overlays": [
+    {
+     "type": "alert",
+     "text": "CONFIDENTIAL",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "image": "01.png",
+   "narration": "It says one word: *paternity*.",
+   "camera": {
+    "zoom": [
+     2.0,
+     2.2
+    ],
+    "focus": [
+     0.5,
+     0.66
+    ]
+   },
+   "overlays": [
+    {
+     "type": "alert",
+     "text": "PATERNITY TEST?!",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "04.png",
+   "narration": "Kiara asks me something.",
+   "camera": {
+    "zoom": [
+     1.5,
+     1.6
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "overlays": [
+    {
+     "type": "say",
+     "from": "KIARA",
+     "text": "Daddy... are we okay?",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "02.png",
+   "narration": "I told her yes. I'm *not* sure.",
+   "camera": {
+    "zoom": [
+     1.3,
+     1.4
+    ],
+    "focus": [
+     0.5,
+     0.42
+    ]
+   },
+   "overlays": [
+    {
+     "type": "card",
+     "label": "",
+     "value": "Send this to the dad who'd do anything",
+     "color": "white",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "image": "06.png",
+   "narration": "Ninety days. Forty dollars. One *choice*.",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "image": "04.png",
+   "narration": "What do I do? Comment A or B. Your vote decides Part 2.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "darken": 0.45,
+   "blur": 3,
+   "duration": 5.0,
+   "cta": {
+    "title": "what would you do?",
+    "options": [
+     {
+      "label": "TAKE IT",
+      "sub": "$5K tonight, but whose money is it?"
+     },
+     {
+      "label": "SAY NO",
+      "sub": "clean hands, $40 and 89 days"
+     }
+    ],
+    "footer": "tomorrow · part 2",
+    "fans_note": "tag friends in the comments → top fans in part 2"
+   }
+  }
+ ],
+ "instagram_caption": "Day 90. Only $40 to my name. My daughter's mom's new husband wants full custody. And there's a sealed envelope I'm terrified to open. 😳\n\nI'm running out of money, time, and options. But I'm not giving up on my little girl.\n\n💵 CASH BALANCE: $40\n\n➕ Every new follower = $12\n❤️ Every like = $1\n\nWhat should Dre do?\n\n🟢 TAKE IT\n🔴 SAY NO\n\nComment your choice. Your vote decides what happens in Part 2!\n\nFollow to help Dre change his story. Tag your friends — top fans could appear in the next episode!\n\n#NinetyDaysDaddy #AIStory #InteractiveSeries #FamilyDrama #Fatherhood"
+}

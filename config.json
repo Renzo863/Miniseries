@@ -5,7 +5,7 @@
     "hashtag": "#ninetydaysdaddy"
   },
   "instagram": {
-    "username": "IL_TUO_ACCOUNT",
+    "username": "ninetydaysdaddy",
     "user_id": "ID_1784_DEL_TUO_ACCOUNT",
     "api_host": "https://graph.facebook.com",
     "api_version": "v26.0"
@@ -50,7 +50,11 @@
     "season_length": 5,
     "ad_safe_part": 5
   },
-  "character_refs": [],
+  "character_refs": [
+    "episodes/ep01/02.png",
+    "episodes/ep01/01.png",
+    "episodes/ep01/04.png"
+  ],
   "voice": {
     "tts": "kokoro",
     "kokoro_voice": "am_fenrir",

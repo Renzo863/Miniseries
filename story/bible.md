@@ -11,7 +11,7 @@ At the end of every episode the audience votes in the comments between two choic
 ## The main character (always the same person)
 - Dre Whitfield, 38, tall and broad-shouldered, deep brown skin, warm dark-brown eyes, short neat beard.
 - Close-cropped black hair with ONE thin silver streak above the right temple.
-- ONE visible scar cutting through his left eyebrow.
+- ONE visible scar cutting vertically through his right eyebrow.
 - Mustard-yellow canvas work jacket (always worn, usually open) over a heather-gray hoodie.
 - Dark jeans, worn tan work boots.
 - His daughter's small beaded bracelet (purple and white beads) always on his right wrist.
