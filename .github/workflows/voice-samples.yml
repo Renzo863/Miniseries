@@ -1,0 +1,42 @@
+name: Campioni voce
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Installa ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg rubberband-cli
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installa librerie
+        run: pip install -r requirements.txt
+      - name: Recupera il modello della voce (Kokoro)
+        uses: actions/cache@v4
+        with:
+          path: kokoro
+          key: kokoro-v1.0
+      - name: Scarica il modello della voce se manca
+        run: |
+          mkdir -p kokoro
+          [ -f kokoro/kokoro-v1.0.onnx ] || curl -sSL -o kokoro/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f kokoro/voices-v1.0.bin ] || curl -sSL -o kokoro/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - name: Crea i campioni
+        env:
+          KOKORO_DIR: ${{ github.workspace }}/kokoro
+        run: python automation/voice_samples.py
+      - name: Salva i campioni
+        run: |
+          git config user.name "serie-ia-bot"
+          git config user.email "serie-ia-bot@users.noreply.github.com"
+          git add samples/
+          git diff --cached --quiet || git commit -m "Campioni voce [skip ci]"
+          git push
