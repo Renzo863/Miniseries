@@ -1763,7 +1763,7 @@ if __name__ == "__main__":
         for d in sorted(os.listdir(base)):
             ep_dir = os.path.join(base, d)
             done = os.path.join(OUT_DIR, f"{d}.mp4")
-            if os.path.isfile(os.path.join(ep_dir, "episode.json")) and not os.path.exists(done):
+            if d.startswith("ep") and os.path.isfile(os.path.join(ep_dir, "episode.json")) and not os.path.exists(done):
                 render_episode(ep_dir)
     else:
         for d in args:
