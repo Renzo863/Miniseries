@@ -1,0 +1,42 @@
+name: Trascrivi voce
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "File audio da trascrivere"
+        default: "assets/voiceover/ep01_elevenlabs.mp3"
+
+permissions:
+  contents: write
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install faster-whisper
+      - name: Trascrivi
+        run: |
+          python - <<'PY'
+          import json, os
+          from faster_whisper import WhisperModel
+          f = "${{ github.event.inputs.file }}"
+          m = WhisperModel("small.en", compute_type="int8")
+          segs, _ = m.transcribe(f, word_timestamps=True)
+          words = [{"w": w.word, "s": round(w.start, 2), "e": round(w.end, 2)} for s in segs for w in s.words]
+          out = os.path.splitext(f)[0] + "_words.json"
+          json.dump(words, open(out, "w"), indent=0)
+          print(" ".join(x["w"] for x in words))
+          PY
+      - name: Salva
+        run: |
+          git config user.name "serie-ia-bot"
+          git config user.email "serie-ia-bot@users.noreply.github.com"
+          git add assets/voiceover/
+          git diff --cached --quiet || git commit -m "Trascrizione voce [skip ci]"
+          git push
