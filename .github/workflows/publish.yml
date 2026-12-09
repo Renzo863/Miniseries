@@ -21,6 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

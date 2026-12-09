@@ -129,6 +129,25 @@ def _edge(text, ep, path_base):
     return mp3
 
 
+def _eleven(text, ep, path_base):
+    """ElevenLabs (voce scelta dall'utente). Chiave nel segreto ELEVENLABS_API_KEY, mai nei file."""
+    import requests
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    vid = ep.get("elevenlabs_voice_id")
+    if not key or not vid:
+        raise RuntimeError("manca ELEVENLABS_API_KEY o elevenlabs_voice_id")
+    body = {"text": text, "model_id": ep.get("elevenlabs_model", "eleven_multilingual_v2")}
+    if ep.get("elevenlabs_settings"):
+        body["voice_settings"] = ep["elevenlabs_settings"]
+    r = requests.post(f"https://api.elevenlabs.io/v1/text-to-speech/{vid}?output_format=mp3_44100_128",
+                      headers={"xi-api-key": key, "Content-Type": "application/json"}, json=body, timeout=120)
+    if r.status_code != 200:
+        raise RuntimeError(f"ElevenLabs {r.status_code}: {r.text[:150]}")
+    mp3 = path_base + ".mp3"
+    open(mp3, "wb").write(r.content)
+    return mp3
+
+
 def make_voice(text, ep, path_base, ep_dir=None, idx=0):
     """Voce narrante. Le voci gia' generate restano in episodes/epXX/voice/ e vengono riusate
     finche' il testo e le impostazioni non cambiano (cosi' il video esce sempre uguale)."""
@@ -137,14 +156,15 @@ def make_voice(text, ep, path_base, ep_dir=None, idx=0):
     tts = ep.get("tts", "edge")
     fx = ep.get("voice_fx", "")
     key = json.dumps([text, tts, ep.get("kokoro_voice"), ep.get("kokoro_speed"), ep.get("voice"),
-                      ep.get("voice_rate"), fx])
+                      ep.get("voice_rate"), fx] + ([ep.get("elevenlabs_voice_id")] if tts == "elevenlabs" else []))
     cache_wav = cache_key = None
     if ep_dir:
         vd = os.path.join(ep_dir, "voice")
         cache_wav, cache_key = os.path.join(vd, f"v{idx + 1:02d}.wav"), os.path.join(vd, f"v{idx + 1:02d}.txt")
         if os.path.exists(cache_wav) and os.path.exists(cache_key) and open(cache_key).read() == key:
             return load_audio(cache_wav)
-    order = [_kokoro, _edge] if tts == "kokoro" else [_edge, _kokoro]
+    # ElevenLabs senza riserva: meglio fermarsi che mischiare due voci nella stessa puntata
+    order = [_eleven] if tts == "elevenlabs" else [_kokoro, _edge] if tts == "kokoro" else [_edge, _kokoro]
     for fn in order:
         try:
             path = fn(text, ep, path_base)
@@ -157,6 +177,8 @@ def make_voice(text, ep, path_base, ep_dir=None, idx=0):
             return a
         except Exception as e:
             print(f"  ({fn.__name__[1:]} non disponibile: {type(e).__name__}: {str(e)[:80]})")
+    if tts == "elevenlabs":
+        raise SystemExit("Voce ElevenLabs non generata: controlla il segreto ELEVENLABS_API_KEY e la voce.")
     print("  (voce non generata)")
     return None
 

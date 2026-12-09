@@ -27,6 +27,7 @@ jobs:
     env:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
       KOKORO_DIR: ${{ github.workspace }}/kokoro
     steps:
       - uses: actions/checkout@v4

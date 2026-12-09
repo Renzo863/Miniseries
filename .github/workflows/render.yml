@@ -44,6 +44,8 @@ jobs:
           [ -f kokoro/voices-v1.0.bin ] || curl -sSL -o kokoro/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
 
       - name: Monta i video
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
           if [ -n "${{ github.event.inputs.episode }}" ]; then
             python render.py "episodes/${{ github.event.inputs.episode }}"
