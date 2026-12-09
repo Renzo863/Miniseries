@@ -1,5 +1,32 @@
 {
-  "episodes": [],
+  "episodes": [
+    {
+      "episode": 1,
+      "folder": "ep01",
+      "day_label": "DAY 90",
+      "title": "The Papers",
+      "summary": "Dre, a single dad in Atlanta with $40, is served custody papers: Simone's new husband Grant wants full custody of 9-year-old Kiara, and the judge gives Dre 90 days to raise $30,000 for a lawyer and a real home. His brother Moe texts an offer of $5K cash tonight, but Moe's money is never clean. A second sealed envelope from Simone's lawyer says 'paternity'. Kiara asks 'Daddy... are we okay?' Vote: TAKE IT (Moe's $5K) or SAY NO.",
+      "vote_options": [
+        "TAKE IT",
+        "SAY NO"
+      ],
+      "stats": {
+        "home": "1 ROOM",
+        "job": "WAREHOUSE"
+      },
+      "arc": {
+        "title": "The Envelope",
+        "part": 1,
+        "season": 1,
+        "finale": false
+      },
+      "final_net_worth": 40,
+      "media_id": null,
+      "permalink": "https://www.instagram.com/reel/DgvcS9ygLaD/",
+      "published_at": null,
+      "followers_at_publish": null
+    }
+  ],
   "last_followers": 0,
   "featured": {},
   "look": {
