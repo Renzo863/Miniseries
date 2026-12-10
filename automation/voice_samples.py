@@ -13,6 +13,10 @@ VOICES = [
     ("5-edge-christopher-deep", render._edge, {"voice": "en-US-ChristopherNeural", "voice_rate": "-5%"}),
     ("6-edge-brian-casual", render._edge, {"voice": "en-US-BrianNeural", "voice_rate": "-5%"}),
 ]
+import json
+if len(sys.argv) > 1 and sys.argv[1] == "eleven":
+    v = json.load(open("config.json"))["voice"]
+    VOICES = [("0-elevenlabs-test", render._eleven, v)]
 os.makedirs("samples", exist_ok=True)
 for name, fn, ep in VOICES:
     try:

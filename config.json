@@ -56,12 +56,14 @@
     "episodes/ep01/04.png"
   ],
   "voice": {
-    "tts": "kokoro",
+    "tts": "elevenlabs",
     "kokoro_voice": "am_fenrir",
     "kokoro_speed": 1.08,
-    "voice_fx": "rubberband=pitch=1.06:formant=preserved",
+    "voice_fx": "",
     "voice_delay": 0.08,
-    "scene_pad": 0.22
+    "scene_pad": 0.22,
+    "elevenlabs_voice_id": "dT47uh8Ek8PuiplN42mD",
+    "elevenlabs_model": "eleven_multilingual_v2"
   },
   "next_episode_note": "",
   "min_hours_between_episodes": 20,

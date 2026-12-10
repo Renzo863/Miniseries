@@ -2,6 +2,10 @@ name: Campioni voce
 
 on:
   workflow_dispatch:
+    inputs:
+      which:
+        description: "all oppure eleven"
+        default: "all"
 
 permissions:
   contents: write
@@ -32,7 +36,8 @@ jobs:
       - name: Crea i campioni
         env:
           KOKORO_DIR: ${{ github.workspace }}/kokoro
-        run: python automation/voice_samples.py
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python automation/voice_samples.py ${{ github.event.inputs.which }}
       - name: Salva i campioni
         run: |
           git config user.name "serie-ia-bot"
