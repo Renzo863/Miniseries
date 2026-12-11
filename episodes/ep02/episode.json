@@ -1,0 +1,422 @@
+{
+ "episode": 2,
+ "day_label": "DAY 89",
+ "series_name": "NINETY DAYS",
+ "hero": "Dre",
+ "tts": "elevenlabs",
+ "voice_fx": "",
+ "voice_delay": 0.08,
+ "scene_pad": 0.22,
+ "net_worth": 40,
+ "caption_mode": "words",
+ "stats": {
+  "home": "1 ROOM",
+  "job": "WAREHOUSE"
+ },
+ "music": "synth",
+ "music_level": 0.13,
+ "ad_safe": false,
+ "kokoro_voice": "am_fenrir",
+ "kokoro_speed": 1.08,
+ "elevenlabs_voice_id": "dT47uh8Ek8PuiplN42mD",
+ "elevenlabs_model": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "image": "05.png",
+   "narration": "I took my brother's money. *Big* mistake?",
+   "camera": {
+    "zoom": [
+     1.25,
+     1.4
+    ],
+    "focus": [
+     0.55,
+     0.45
+    ]
+   },
+   "sfx": "hit",
+   "overlays": [
+    {
+     "type": "hook",
+     "text": "I TOOK THE $5K",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "image": "01.png",
+   "narration": "You voted. *Take it*.",
+   "camera": {
+    "zoom": [
+     1.03,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "card",
+     "label": "YOU VOTED",
+     "value": "TAKE IT",
+     "color": "green",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "05.png",
+   "narration": "But first, *you* showed up.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "image": "05.png",
+   "narration": "Eight of you followed. That's a *hundred* bucks.",
+   "camera": {
+    "zoom": [
+     1.12,
+     1.2
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "money": [
+    {
+     "amount": 100,
+     "label": "FROM YOU",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "01.png",
+   "narration": "Midnight. Moe's car lot.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus": [
+     0.6,
+     0.4
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "MOE · MY BIG BROTHER",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "01.png",
+   "narration": "Five grand. Cash. In a *paper bag*.",
+   "camera": {
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "focus": [
+     0.5,
+     0.62
+    ]
+   },
+   "money": [
+    {
+     "amount": 5000,
+     "label": "MOE'S BAG",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "02.png",
+   "narration": "He smiles.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "overlays": [
+    {
+     "type": "say",
+     "from": "MOE",
+     "text": "Family helps family, Dre.",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "image": "02.png",
+   "narration": "Then he adds one thing.",
+   "camera": {
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "overlays": [
+    {
+     "type": "say",
+     "from": "MOE",
+     "text": "Just one favor. Later.",
+     "at": 0.1
+    },
+    {
+     "type": "alert",
+     "text": "ONE FAVOR?!",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "image": "03.png",
+   "narration": "Morning. I meet a lawyer. *Ms. Okafor*.",
+   "camera": {
+    "zoom": [
+     1.03,
+     1.1
+    ],
+    "focus": [
+     0.55,
+     0.45
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "MS. OKAFOR · LAWYER",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "image": "03.png",
+   "narration": "Her retainer: *twenty-five hundred*.",
+   "camera": {
+    "zoom": [
+     1.4,
+     1.5
+    ],
+    "focus": [
+     0.68,
+     0.35
+    ]
+   },
+   "money": [
+    {
+     "amount": -2500,
+     "label": "LAWYER",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "03.png",
+   "narration": "She reads the papers. Then she *frowns*.",
+   "camera": {
+    "zoom": [
+     1.7,
+     1.85
+    ],
+    "focus": [
+     0.75,
+     0.25
+    ]
+   }
+  },
+  {
+   "image": "03.png",
+   "narration": "Grant filed three weeks *before* Simone told me.",
+   "camera": {
+    "zoom": [
+     1.6,
+     1.75
+    ],
+    "focus": [
+     0.22,
+     0.25
+    ]
+   }
+  },
+  {
+   "image": "03.png",
+   "narration": "Why the *rush*?",
+   "camera": {
+    "zoom": [
+     1.9,
+     2.05
+    ],
+    "focus": [
+     0.22,
+     0.24
+    ]
+   },
+   "sfx": "hit",
+   "overlays": [
+    {
+     "type": "alert",
+     "text": "WHY THE RUSH?",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "04.png",
+   "narration": "Back home, Kiara's drawing our *family*.",
+   "camera": {
+    "zoom": [
+     1.03,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "image": "04.png",
+   "narration": "Me. Her. And a man in a *suit*.",
+   "camera": {
+    "zoom": [
+     1.4,
+     1.6
+    ],
+    "focus": [
+     0.6,
+     0.62
+    ]
+   }
+  },
+  {
+   "image": "07.png",
+   "narration": "Then my phone buzzes. *Moe*.",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "dm",
+     "from": "MOE",
+     "text": "Tomorrow night. Drive a car for me. No questions.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "image": "06.png",
+   "narration": "No *questions*.",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.3
+    ],
+    "focus": [
+     0.55,
+     0.3
+    ]
+   }
+  },
+  {
+   "image": "05.png",
+   "narration": "That bag just got *heavy*.",
+   "camera": {
+    "zoom": [
+     1.3,
+     1.45
+    ],
+    "focus": [
+     0.62,
+     0.6
+    ]
+   },
+   "overlays": [
+    {
+     "type": "card",
+     "label": "",
+     "value": "Send this to someone who'd never take the bag",
+     "color": "white",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "06.png",
+   "narration": "Do I do his favor? Or pay him back *now*?",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "image": "05.png",
+   "narration": "Comment A or B. Your vote decides Part 3.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "darken": 0.45,
+   "blur": 3,
+   "duration": 5.0,
+   "cta": {
+    "title": "what would you do?",
+    "options": [
+     {
+      "label": "DRIVE IT",
+      "sub": "keep the $5K, but what's in that car?"
+     },
+     {
+      "label": "PAY BACK",
+      "sub": "clean hands, back to $640"
+     }
+    ],
+    "footer": "tomorrow · part 3",
+    "fans_note": "tag friends in the comments → top fans in part 3"
+   }
+  }
+ ],
+ "instagram_caption": "Day 89. I took my brother's $5,000... and now he wants a favor. 😳\n\n💵 CASH: $2,640\n➕ Every new follower = $12\n❤️ Every like = $1\n\nDo I do Moe's favor or pay him back?\n\n🟢 DRIVE IT\n🔴 PAY BACK\n\nComment your choice. Your vote decides Part 3!\nFollow to help Dre keep his daughter. Tag your friends — top fans could appear in the next episode!\n\n#NinetyDaysDaddy #AIStory #InteractiveSeries #FamilyDrama #Fatherhood"
+}

@@ -25,8 +25,10 @@ At the end of every episode the audience votes in the comments between two choic
 - Simone, 36: Dre's ex-wife. Shoulder-length braids, small gold hoops, navy blazer. Not a villain: torn, hiding something.
 - Grant Holloway, 45: Simone's new husband. Clean-shaven, silver-rimmed glasses, charcoal suit, expensive watch.
   Polished and generous in public. Something about his past does not add up.
-- Marcus "Moe" Whitfield, 41: Dre's older brother. Bald, gold chain, red track jacket. Runs a used-car lot.
+- Marcus "Moe" Whitfield, 41: Dre's older brother. Bald, short goatee, thick gold chain, dark red track jacket with white stripes on the sleeves. Runs a used-car lot.
   Loves Dre, but his money is never clean and never free.
+- Ms. Okafor, 50s: Dre's custody lawyer. Short gray natural hair, gold-rimmed glasses, emerald-green blazer, gold chain.
+  Sharp, honest, expensive. She notices what others miss.
 - Miss Lorraine, 67: Dre's neighbor and Kiara's babysitter. Silver afro, reading glasses on a chain. The voice of wisdom.
 
 ## The secret (season 1)
