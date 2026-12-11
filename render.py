@@ -1562,7 +1562,7 @@ def scene_job(job):
 def episode_history(ep_dir, number):
     """Soldi finali degli episodi precedenti (per l'elenco nella barra)."""
     hist = []
-    for jf in sorted(glob.glob(os.path.join(os.path.dirname(ep_dir), "*", "episode.json"))):
+    for jf in sorted(glob.glob(os.path.join(os.path.dirname(ep_dir), "ep*", "episode.json"))):
         try:
             e = json.load(open(jf, encoding="utf-8"))
         except Exception:
