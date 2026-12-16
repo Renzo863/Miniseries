@@ -1,0 +1,354 @@
+{
+ "episode": 3,
+ "day_label": "DAY 88",
+ "series_name": "NINETY DAYS",
+ "hero": "Dre",
+ "tts": "elevenlabs",
+ "voice_fx": "",
+ "voice_delay": 0.08,
+ "scene_pad": 0.22,
+ "net_worth": 2640,
+ "caption_mode": "words",
+ "stats": {
+  "home": "1 ROOM",
+  "job": "WAREHOUSE"
+ },
+ "music": "synth",
+ "music_level": 0.13,
+ "ad_safe": false,
+ "kokoro_voice": "am_fenrir",
+ "kokoro_speed": 1.08,
+ "elevenlabs_voice_id": "dT47uh8Ek8PuiplN42mD",
+ "elevenlabs_model": "eleven_multilingual_v2",
+ "scenes": [
+  {
+   "image": "04.png",
+   "narration": "I drove the car. I should've *looked* first.",
+   "camera": {
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "sfx": "hit",
+   "overlays": [
+    {
+     "type": "hook",
+     "text": "WHOSE CAR IS THIS?",
+     "at": 0.0
+    }
+   ]
+  },
+  {
+   "image": "01.png",
+   "narration": "Last time, you stayed quiet. So I *chose*.",
+   "camera": {
+    "zoom": [
+     1.03,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "overlays": [
+    {
+     "type": "card",
+     "label": "NO VOTES",
+     "value": "I DROVE IT",
+     "color": "yellow",
+     "at": 0.4
+    }
+   ]
+  },
+  {
+   "image": "01.png",
+   "narration": "Two of you liked it. Every bit *counts*.",
+   "camera": {
+    "zoom": [
+     1.15,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "money": [
+    {
+     "amount": 2,
+     "label": "FROM YOU",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "02.png",
+   "narration": "Ten p.m. Moe tosses me the keys.",
+   "camera": {
+    "zoom": [
+     1.03,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "overlays": [
+    {
+     "type": "say",
+     "from": "MOE",
+     "text": "Garage on Fifth. Leave it. Walk away.",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "02.png",
+   "narration": "Black sedan. *Too* clean for Moe's lot.",
+   "camera": {
+    "zoom": [
+     1.4,
+     1.55
+    ],
+    "focus": [
+     0.45,
+     0.6
+    ]
+   }
+  },
+  {
+   "image": "01.png",
+   "narration": "Red light. Something in the glovebox *rattles*.",
+   "camera": {
+    "zoom": [
+     1.2,
+     1.35
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "image": "03.png",
+   "narration": "I shouldn't look. I *look*.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.15
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "image": "03.png",
+   "narration": "Registration card. One *name*.",
+   "camera": {
+    "zoom": [
+     1.5,
+     1.7
+    ],
+    "focus": [
+     0.45,
+     0.48
+    ]
+   }
+  },
+  {
+   "image": "04.png",
+   "narration": "Grant Holloway.",
+   "camera": {
+    "zoom": [
+     1.4,
+     1.6
+    ],
+    "focus": [
+     0.5,
+     0.33
+    ]
+   },
+   "sfx": "hit",
+   "overlays": [
+    {
+     "type": "alert",
+     "text": "GRANT HOLLOWAY?!",
+     "at": 0.1
+    }
+   ]
+  },
+  {
+   "image": "07.png",
+   "narration": "Why does my brother have Grant's *car*?",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "image": "08.png",
+   "narration": "Then my phone lights up. *Simone*.",
+   "camera": {
+    "zoom": [
+     1.04,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "overlays": [
+    {
+     "type": "dm",
+     "from": "SIMONE",
+     "text": "Are you with Moe? Don't trust him. Don't trust Grant either.",
+     "at": 0.2
+    }
+   ]
+  },
+  {
+   "image": "06.png",
+   "narration": "Don't trust *either* of them?",
+   "camera": {
+    "zoom": [
+     1.1,
+     1.25
+    ],
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tag",
+     "text": "SIMONE · KIARA'S MOM",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "image": "05.png",
+   "narration": "Behind me, headlights. *Following*.",
+   "camera": {
+    "zoom": [
+     1.3,
+     1.5
+    ],
+    "focus": [
+     0.6,
+     0.42
+    ]
+   },
+   "sfx": "hit"
+  },
+  {
+   "image": "02.png",
+   "narration": "I drop the car. Moe pays me.",
+   "camera": {
+    "zoom": [
+     1.5,
+     1.65
+    ],
+    "focus": [
+     0.75,
+     0.4
+    ]
+   },
+   "money": [
+    {
+     "amount": 500,
+     "label": "MOE",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "image": "04.png",
+   "narration": "Five hundred for one drive. That's not a favor. That's a *hook*.",
+   "camera": {
+    "zoom": [
+     1.25,
+     1.35
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "overlays": [
+    {
+     "type": "card",
+     "label": "",
+     "value": "Send this to the friend who reads the fine print",
+     "color": "white",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "image": "05.png",
+   "narration": "Ninety days. Two men lying. One *daughter*.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.12
+    ],
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "image": "06.png",
+   "narration": "Who do I face first? Comment A or B. Your vote decides Part 4.",
+   "camera": {
+    "zoom": [
+     1.05,
+     1.1
+    ],
+    "focus": [
+     0.5,
+     0.35
+    ]
+   },
+   "darken": 0.45,
+   "blur": 3,
+   "duration": 5.5,
+   "cta": {
+    "title": "who do i face first?",
+    "options": [
+     {
+      "label": "ASK MOE",
+      "sub": "face my brother tonight"
+     },
+     {
+      "label": "CALL SIMONE",
+      "sub": "hear her secret, risk the case"
+     }
+    ],
+    "footer": "tomorrow · part 4",
+    "fans_note": "tag friends in the comments → top fans in part 4"
+   }
+  }
+ ],
+ "instagram_caption": "Day 88. My brother's \"favor\" was a car... and the name in the glovebox stopped my heart. 😳\n\n💵 CASH: $3,142\n➕ Every new follower = $12\n❤️ Every like = $1\n\nWho do I face first?\n\n🟢 ASK MOE\n🔴 CALL SIMONE\n\nComment your choice. Your vote decides Part 4!\nCatch up on Parts 1 & 2 on the page. Tag your friends — top fans could appear in the next episode!\n\n#NinetyDaysDaddy #AIStory #InteractiveSeries #FamilyDrama #Fatherhood"
+}
