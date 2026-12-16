@@ -51,6 +51,32 @@
       "permalink": null,
       "published_at": null,
       "followers_at_publish": null
+    },
+    {
+      "episode": 3,
+      "folder": "ep03",
+      "day_label": "DAY 88",
+      "title": "Whose Car?",
+      "summary": "No votes, so Dre chose DRIVE IT (2 likes add $2). Moe tosses him keys to a clean black sedan: 'Garage on Fifth. Leave it. Walk away.' At a red light Dre finds the registration in the glovebox: Grant Holloway's car. Simone texts secretly: 'Are you with Moe? Don't trust him. Don't trust Grant either.' Headlights follow him. Moe pays $500 for the drive. Vote: ASK MOE or CALL SIMONE.",
+      "vote_options": [
+        "ASK MOE",
+        "CALL SIMONE"
+      ],
+      "stats": {
+        "home": "1 ROOM",
+        "job": "WAREHOUSE"
+      },
+      "arc": {
+        "title": "The Envelope",
+        "part": 3,
+        "season": 1,
+        "finale": false
+      },
+      "final_net_worth": 3142,
+      "media_id": null,
+      "permalink": null,
+      "published_at": "2026-12-16T15:59:00+00:00",
+      "followers_at_publish": null
     }
   ],
   "last_followers": 0,
