@@ -25,6 +25,32 @@
       "permalink": "https://www.instagram.com/reel/DgvcS9ygLaD/",
       "published_at": null,
       "followers_at_publish": null
+    },
+    {
+      "episode": 2,
+      "folder": "ep02",
+      "day_label": "DAY 89",
+      "title": "Moe's Money",
+      "summary": "Audience voted TAKE IT: fans' support adds $100, Moe hands Dre $5,000 cash in a paper bag at his car lot at midnight ('Family helps family... just one favor, later'). Dre pays lawyer Ms. Okafor a $2,500 retainer; she notices Grant filed for custody three weeks before Simone told Dre. Kiara draws Dre, herself and a man in a suit. Moe texts: 'Tomorrow night. Drive a car for me. No questions.' Vote: DRIVE IT or PAY BACK.",
+      "vote_options": [
+        "DRIVE IT",
+        "PAY BACK"
+      ],
+      "stats": {
+        "home": "1 ROOM",
+        "job": "WAREHOUSE"
+      },
+      "arc": {
+        "title": "The Envelope",
+        "part": 2,
+        "season": 1,
+        "finale": false
+      },
+      "final_net_worth": 2640,
+      "media_id": null,
+      "permalink": null,
+      "published_at": null,
+      "followers_at_publish": null
     }
   ],
   "last_followers": 0,
